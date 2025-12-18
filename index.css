@@ -50,6 +50,7 @@ section .panel button{
     border-radius: 4px;
     background: var(--primary-color);
     margin: 10px 0;
+    cursor: pointer;
 }
 section .panel table{
     border-collapse: collapse;
@@ -62,6 +63,20 @@ section .panel table thead{
 section .panel table tr{
     height: 40px;
 }
+section .panel table tr th,
+section .panel table tr td{
+    border: 1px solid var(--border-color);
+}
+section .panel table tbody tr .remove-row{
+    color: var(--grand-total-color);
+    cursor: pointer;
+}
+section .panel table tbody tr td input{
+    border: none;
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+}
+
 section .panel .summary{
     margin-top: 10px;
     border-top: 3px dashed var(--border-color);

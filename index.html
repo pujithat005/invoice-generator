@@ -9,12 +9,12 @@
     <link rel="stylesheet" href="index.css"/>
     <script type="text/javascript" src="script.js"></script>
 </head>
-<body>
+<body onload="loadData()">
     <section>
         <div class="panel">
             <h1>Simple Invoice Generator</h1>
             <legend>Tax Rate: 18% GST</legend>
-            <button>Add New Item</button>
+            <button onclick="addItem()">Add New Item</button>
             <table>
                 <thead>
                     <tr>
